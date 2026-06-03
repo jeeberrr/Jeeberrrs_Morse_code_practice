@@ -4,7 +4,7 @@ Got bored, and cause im getting into ham radio I wanted to make a good morse pra
 
 ## HOW TO USE
 
-```git clone https://github.com/jeeberrr/Jeeberrrs_Morse_code_practice && cd Jeeberrrs-Morse_code_practice```
+```git clone https://github.com/jeeberrr/Jeeberrrs_Morse_code_practice && cd Jeeberrrs_Morse_code_practice```
 
 ```pip install -r requirements.txt```
 
